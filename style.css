@@ -1,0 +1,40 @@
+.mine{
+    background-color: rgb(241, 239, 239);
+  
+
+}
+#countlabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#btn-container{
+    text-align: center;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: 'Poppins', sans-serif;
+}
+
+.button{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgb(31, 170, 43);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+    gap: 10px;
+
+}
+button:hover{
+    background-color: rgb(46, 180, 151);
+}
+#count{
+    display: block;
+    text-align: center;
+
+}
